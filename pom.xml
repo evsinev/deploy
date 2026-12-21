@@ -31,9 +31,11 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
         <logback.version>1.6.5</logback.version>
-        <vertx.version>   4.5.36 </vertx.version>
+        <!-- 4.5.38: brings netty 4.1.142.Final (CVE-2026-1474xx); fixes CVE-2026-147782, -150090, -150091, -153831 -->
+        <vertx.version>   4.5.38 </vertx.version>
         <slf4j.version>2.0.18</slf4j.version>
-        <jackson.version>2.22.3</jackson.version>
+        <!-- 2.23.1: CVE-2026-142547 (jackson-core 2.22.0 through 2.23.0) -->
+        <jackson.version>2.23.1</jackson.version>
         <asm.version>9.11.1</asm.version>
 
         <!-- Agent version reported to the dashboard; baked at build time (release.yml passes the git tag). -->
