@@ -7,6 +7,16 @@ Notable user-facing changes per release. Each [GitHub release](https://github.co
 attaches the runnable jars (`deploy-server-<tag>.jar`, `deploy-agent-<tag>.jar`) — see
 [Installation](/deploy/installation/#run-from-a-release).
 
+## 1.0-31
+
+**JSON logs no longer lose events, and dependencies with known CVEs are updated**
+
+- The [strilog](https://github.com/evsinev/strilog-encoder) JSON encoder is updated to 2.0-3. A log event is
+  now written even when its text contains a character cut in half (such as part of an emoji), a key is null, or
+  an argument fails in `toString()`. A memory leak when the logging configuration is restarted is fixed. The
+  encoder class and the JSON fields are the same, so logback configurations need no change.
+- Vert.x, Netty and Jackson are updated to pick up their CVE fixes.
+
 ## 1.0-30
 
 **Logs can be written as JSON, and dependencies with known CVEs are updated**
